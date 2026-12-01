@@ -2,6 +2,10 @@
 # Resource Centre System
 # ============================================================
 
+from email.mime import message
+from turtle import title
+
+
 cameras = [
     ["C001", "Nikon COOLPIX L32", "Yes", ""],
     ["C002", "Canon PowerShot A4000 IS", "Yes", ""],
@@ -53,8 +57,9 @@ def go():
         if choice == 1:
             print("")
             print("==============================================")
-            print("Add an item")
+            print_header("Add an item")
             print("==============================================")
+
             print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
@@ -75,8 +80,9 @@ def go():
         elif choice == 2:
             print("")
             print("==============================================")
-            print("Display available items")
+            print_header("Display available items")
             print("==============================================")
+            
             for i in cameras:
                 if i[2] == "Yes":
                     print(i[0], i[1])
@@ -87,8 +93,9 @@ def go():
         elif choice == 3:
             print("")
             print("==============================================")
-            print("Loan an item")
+            print_header("Loan an item")
             print("==============================================")
+
             print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
@@ -123,8 +130,9 @@ def go():
         elif choice == 4:
             print("")
             print("==============================================")
-            print("Return an item")
+            print_header("Return an item")
             print("==============================================")
+            
             print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
@@ -156,10 +164,5 @@ def go():
         choice = menu()
 
     print("Good bye.")
-
-
-def tag_unused():
-    return "___never___"
-
 
 go()
