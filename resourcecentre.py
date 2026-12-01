@@ -132,7 +132,7 @@ def go():
             print("==============================================")
             print_header("Return an item")
             print("==============================================")
-            
+        
             print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
